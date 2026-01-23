@@ -1,18 +1,25 @@
 public class Main {
     public static void main(String[] args) {
-        //定義變數(記得加雙引號，記得取英文名子)
-        String myName = "王明善";
-        int id = 31108;
-        int age = 27;
-        String jobTitle = "一線三星 警員";
-        boolean isWorking = true;
+        //1. 定義員警狀態
+        String policeName = "王明善";
+        // 試著把這裡改成 false 看看結果如何
+        boolean isOnDuty = false;
 
-        //輸出資料用(用 + 號把標籤跟變數黏再一起)
-        System.out.println("=== 警員資料卡 ===");
-        System.out.println("姓名:" +myName);
-        System.out.println("編號:" + id);
-        System.out.println("年齡:" + age);
-        System.out.println("職稱:" + jobTitle);
-        System.out.println("執勤中:" + isWorking);
+        System.out.println("=== 裝備領用系統啟動 ===");
+        System.out.println("申請人：" + policeName);
+        System.out.println("狀態檢查中...");
+
+        //2. 邏輯核心判斷(請填空)
+        // 這裡的 ??? 要填入什麼變數?
+        if (isOnDuty) {
+            // 如果是 true (上班中)
+            System.out.println("✅ 核可！准許領用 PPQ M2 手槍一把");
+            System.out.println("系統紀錄：領用時間 20:00");
+        } else{
+            // 如果是 false (休假中)
+            System.out.println("❌ 駁回！非勤務時間。");
+            System.out.println("警告：請勿違規領用裝備！");
+        }
+        System.out.println("=== 系統結束 ===");
+        }
     }
-}
