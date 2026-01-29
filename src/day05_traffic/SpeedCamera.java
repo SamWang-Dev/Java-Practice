@@ -15,16 +15,16 @@ public class SpeedCamera {
         System.out.println("請輸入車輛時速 (Speed): ");
         int speed=scanner.nextInt(); // 這是車速
 
-        // Todo 1 判斷是否超速
+        //Todo 1 判斷是否超速
         if (limit<speed){
-            // Todo 2 如果超速了，計算超速是多少(diff)
+            //Todo 2 如果超速了，計算超速是多少(diff)
             int diff=speed-limit;
 
-            // Todo 3 印出 " 超速! 超過多少km/h(diff)
+            //Todo 3 印出 " 超速! 超過多少km/h(diff)
             System.out.println("超速！超過 " + diff + "km/h");
 
         } else {
-            // Todo 4 : 如果沒超速
+            //Todo 4 : 如果沒超速
             System.out.println("安全駕駛(Safe)");
 
         }
